@@ -64,7 +64,8 @@ public class TestCases {
         WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
         WebElement nameElement = wait.until(ExpectedConditions.visibilityOfElementLocated(
                 By.xpath("//div[@role='heading'][.//span[normalize-space()='Name']]/following::input[@type='text'][1]")));
-        nameElement.sendKeys("Crio Lerner");
+        nameElement.sendKeys("Crio Learner");
+        System.out.println(nameElement.getText());
         // Thread.sleep(2000);
 
         long epoch = System.currentTimeMillis() / 1000;
@@ -73,6 +74,7 @@ public class TestCases {
         WebElement answerElement = wait.until(ExpectedConditions.visibilityOfElementLocated(
                 By.xpath("//div[@role='heading'][.//span[normalize-space()='Why are you practicing Automation?']]/following::textarea[1]")));
         answerElement.sendKeys("I want to be the best QA Engineer!" + " " + epoch);
+        System.out.println(answerElement.getText());
         // Thread.sleep(2000);
 
 
